@@ -14,10 +14,6 @@
 
 ---
 
-<p align="center">
-  <img src="appIndex.png" alt="App Screenshot" width="900" />
-</p>
-
 
 ## Features
 
